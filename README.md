@@ -258,9 +258,24 @@ These results reflect the available project verification record in `CODE0_DOCUME
 - **Vite temporary/output files:** local Vite commands encountered `EPERM` while writing a temporary config file and the build output directory. A config-loader runner attempt proceeded through module transformation but still hit a filesystem permission error at `frontend/dist`. No application source workaround was made or claimed.
 - **MongoDB startup evidence:** one earlier backend start attempt failed at database connection, while later manually checked GET requests returned records. The README reports both observations without claiming a particular connection log or uninterrupted availability.
 
+
 ## 16. Screenshots
 
-No verified screenshot files were found in the project documentation used for this README. Add actual screenshots here when available; no sample or placeholder image is presented as a project screenshot.
+### Dashboard
+![LabTrack Dashboard](screenshots/dashboard.png)
+
+### Appointments
+![Appointments Management](screenshots/appointments.png)
+
+### Sample Collection
+![Sample Collection](screenshots/sample-collection.png)
+
+### Test Results & Reports
+![Test Results](screenshots/test-results.png)
+
+### Billing & Payments
+![Billing and Payments](screenshots/billing-payments.png)
+
 
 ## 17. Future Enhancements
 

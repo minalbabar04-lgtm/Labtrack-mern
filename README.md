@@ -260,6 +260,12 @@ These results reflect the available project verification record in `CODE0_DOCUME
 
 
 ## 16. Screenshots
+### Patients Management
+![Patients](screenshots/patients.png)
+
+### Laboratory Tests
+![Laboratory Tests](screenshots/tests.png)
+
 
 ### Dashboard
 ![LabTrack Dashboard](screenshots/dashboard.png)
